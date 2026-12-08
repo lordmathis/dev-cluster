@@ -8,3 +8,4 @@ resources:
   - tailscale
   - k8up
   - cloudnative-pg
+  - k8s-monitoring
